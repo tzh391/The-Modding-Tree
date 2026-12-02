@@ -38827,10 +38827,10 @@ addLayer("ch", {
                 }, // hasMilestone("ch", 27)
                 28: {
                         requirementDescription(){
-                                return "11971 Chromosomes"
+                                return "1174 Chromosomes"
                         },
                         done(){
-                                return player.ch.points.gte(11971)
+                                return player.ch.points.gte(1174)
                         },
                         unlocked(){
                                 return true
