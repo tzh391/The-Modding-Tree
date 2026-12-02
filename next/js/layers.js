@@ -36494,10 +36494,10 @@ addLayer("an", {
                 }, // hasMilestone("an", 39)
                 40: {
                         requirementDescription(){
-                                return "7e5118 Animals"
+                                return "5e521 Animals"
                         },
                         done(){
-                                return player.an.points.gte("7e5118")
+                                return player.an.points.gte("5e521")
                         },
                         unlocked(){
                                 return true
