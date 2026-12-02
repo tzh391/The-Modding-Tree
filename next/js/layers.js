@@ -36494,10 +36494,10 @@ addLayer("an", {
                 }, // hasMilestone("an", 39)
                 40: {
                         requirementDescription(){
-                                return "7e518 Animals"
+                                return "7e5118 Animals"
                         },
                         done(){
-                                return player.an.points.gte("7e518")
+                                return player.an.points.gte("7e5118")
                         },
                         unlocked(){
                                 return true
@@ -38827,10 +38827,10 @@ addLayer("ch", {
                 }, // hasMilestone("ch", 27)
                 28: {
                         requirementDescription(){
-                                return "1171 Chromosomes"
+                                return "11971 Chromosomes"
                         },
                         done(){
-                                return player.ch.points.gte(1171)
+                                return player.ch.points.gte(11971)
                         },
                         unlocked(){
                                 return true
