@@ -44335,7 +44335,7 @@ addLayer("pl", {
                         },
                         cost:() => new Decimal(200),
                         unlocked(){
-                                return player.pl.best.gte(150) || player.hu.unlocked
+                                return player.pl.best.gte(198) || player.hu.unlocked
                         }, // hasUpgrade("pl", 44)
                 },
                 45: {
