@@ -45072,7 +45072,7 @@ addLayer("hu", {
                                 if (player.r.unlocked) return "Add 1 to the Human gain exponent per upgrade - 2"
                                 return "Add 1 to the Human gain exponent per upgrade - 2 and bulk 10x Token II buyables"
                         },
-                        cost:() => new Decimal(1e5),
+                        cost:() => new Decimal(3e5),
                         unlocked(){
                                 return player.pl.best.gte(285) || hasUpgrade("hu", 13)
                         }, // hasUpgrade("hu", 13)
