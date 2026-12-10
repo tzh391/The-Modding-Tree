@@ -45059,7 +45059,7 @@ addLayer("hu", {
                         description(){
                                 return "Up Quark's exponent is Animaless? completions - 100 (min 7) and apply Humans I per milestone"
                         },
-                        cost:() => new Decimal(1e5),
+                        cost:() => new Decimal(2e5),
                         unlocked(){
                                 return player.pl.best.gte(276) || hasUpgrade("hu", 12)
                         }, // hasUpgrade("hu", 12)
