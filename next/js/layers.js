@@ -45097,7 +45097,7 @@ addLayer("hu", {
                         description(){
                                 return "Each other Plant past 358 subtracts .001 from the Mastery III base (max 10)"
                         },
-                        cost:() => new Decimal(1e9),
+                        cost:() => new Decimal(5e9),
                         unlocked(){
                                 return player.pl.best.gte(345) || hasUpgrade("hu", 15)
                         }, // hasUpgrade("hu", 15)
