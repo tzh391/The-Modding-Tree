@@ -48402,10 +48402,10 @@ addLayer("hu", {
                 }, // hasMilestone("hu", 64)
                 65: {
                         requirementDescription(){
-                                return "3e11,290 Humans"
+                                return "1e11,457 Humans"
                         },
                         done(){
-                                return player.hu.points.gte("3e11890")
+                                return player.hu.points.gte("1e11457")
                         },
                         unlocked(){
                                 return hasMilestone("hu", 6)
