@@ -48405,7 +48405,7 @@ addLayer("hu", {
                                 return "3e11,290 Humans"
                         },
                         done(){
-                                return player.hu.points.gte("3e11290")
+                                return player.hu.points.gte("3e11890")
                         },
                         unlocked(){
                                 return hasMilestone("hu", 6)
